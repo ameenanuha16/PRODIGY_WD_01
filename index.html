@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A creative and responsive landing page built with HTML, CSS and JavaScript.">
+    <title>NOVA | Creative Digital Experience</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar" id="navbar">
+
+        <a href="#home" class="logo">NOVA<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false">
+            ☰
+        </button>
+
+        <nav id="navMenu">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#services" class="nav-link">Services</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="tag">CREATIVE DIGITAL EXPERIENCE</p>
+
+            <h1>
+                Design your<br>
+                <span>next chapter.</span>
+            </h1>
+
+            <p class="hero-description">
+                Ideas become extraordinary when creativity
+                meets technology. Explore a new digital
+                experience.
+            </p>
+
+            <a href="#about" class="main-button">
+                Explore More ↗
+            </a>
+
+        </div>
+
+
+        <!-- Creative Artwork -->
+        <div class="hero-art">
+
+            <div class="glow-circle"></div>
+
+            <div class="glass-card">
+
+                <span>01 / 04</span>
+
+                <h2>Think.</h2>
+                <h2>Create.</h2>
+                <h2>Innovate.</h2>
+
+                <p>Make something remarkable.</p>
+
+            </div>
+
+            <div class="floating-ball ball-one"></div>
+            <div class="floating-ball ball-two"></div>
+
+        </div>
+
+        <div class="scroll-text">
+            SCROLL TO EXPLORE ↓
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+
+        <p class="tag">01 — ABOUT US</p>
+
+        <h2>
+            Creativity has<br>
+            <span>no boundaries.</span>
+        </h2>
+
+        <p>
+            We believe in combining creativity, technology
+            and imagination to create meaningful digital
+            experiences. Every great idea starts with curiosity.
+        </p>
+
+    </section>
+
+
+    <!-- Services Section -->
+    <section class="section services" id="services">
+
+        <p class="tag">02 — WHAT WE DO</p>
+
+        <h2>Explore our world.</h2>
+
+        <div class="service-grid">
+
+            <div class="service-card">
+
+                <span>✦ 01</span>
+
+                <h3>Design</h3>
+
+                <p>
+                    Beautiful and engaging digital experiences.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <span>✧ 02</span>
+
+                <h3>Develop</h3>
+
+                <p>
+                    Modern websites built with creative technology.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <span>✳ 03</span>
+
+                <h3>Innovate</h3>
+
+                <p>
+                    Turning imaginative ideas into reality.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+
+<section class="section contact" id="contact">
+
+    <p class="tag">03 — GET IN TOUCH</p>
+
+    <h2>
+        Let's create<br>
+        <span>something great.</span>
+    </h2>
+
+    <p class="contact-description">
+        Have an idea or a project in mind?
+        Send us a message!
+    </p>
+
+    <form class="contact-form" id="contactForm">
+
+        <input type="text" id="name"
+            placeholder="Your Name" required>
+
+        <input type="email" id="email"
+            placeholder="Your Email" required>
+
+        <textarea id="message"
+            placeholder="Write your message..."
+            rows="5" required></textarea>
+
+        <button type="submit" class="main-button">
+            Send Message ↗
+        </button>
+
+        <p id="formStatus"></p>
+
+    </form>
+
+</section>
+    
+    <!-- Footer -->
+    <footer>
+
+        <p>© 2026 NOVA. Designed with creativity.</p>
+
+        <a href="#home">Back to top ↑</a>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
